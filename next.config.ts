@@ -146,6 +146,11 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      ...["", "/tr"].map((prefix) => ({
+        source: `${prefix}/category/kitchen-and-bar/cutting-boards-cake-pans-kitchen`,
+        destination: `${prefix}/category/kitchen-and-bar/cutting-boards`,
+        permanent: true,
+      })),
       { source: "/custom-order", destination: "/quote", permanent: true },
       // FomaFlow seller auth is not launching yet. The login page and the
       // dashboard preview were removed; their entry point is now the reseller
