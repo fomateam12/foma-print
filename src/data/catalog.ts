@@ -103,7 +103,16 @@ interface SubAssignment {
   subSlug: string;
   subName: string;
 }
+const servingTray: SubAssignment = {
+  subId: "180", subSlug: "serving-trays", subName: "Serving Trays",
+};
 const SUB_OVERRIDES: Record<string, SubAssignment> = {
+  GFT1170: servingTray,
+  GFT1171: servingTray,
+  GFT1172: servingTray,
+  GFT572: servingTray,
+  GFT573: servingTray,
+  GFT034: { subId: "2", subSlug: "bbq-sets-and-utensils", subName: "BBQ Sets and Utensils" },
   // Whiskey stone set sits with the other bar gift sets (re-listed 28 Oct 2026).
   GFT159: { subId: "110", subSlug: "bar-gift-sets", subName: "Whiskey Stone Set" },
   // 20 oz. Polar Camel Tumblers split into 5 type subcategories (user request).
@@ -8549,6 +8558,9 @@ const ADDED_PRODUCTS: RawProduct[] = [
 /* New subcategories the additions introduce, keyed by the (post-merge)
    category slug they belong under. Count is recomputed from products. */
 const ADDED_SUBCATEGORIES: Record<string, RawCategory["subcategories"]> = {
+  "kitchen-and-bar": [
+    { subId: servingTray.subId, slug: servingTray.subSlug, name: servingTray.subName, count: 0 },
+  ],
   // New subcategory under Gifts & Promotions: gift-set style bar items
   // (card & dice sets, whiskey stone sets, wine boxes, poker/beer sets)
   // split out of "Cigar Accessories & Bar Gift Sets" (user request), which
@@ -9339,6 +9351,8 @@ const GIFTS_CATS = {
 // categories by subcategory (user request). Unmapped subs fall to Personal.
 const GIFTS_SPLIT: Record<string, { id: string; slug: string; name: string }> = {
   "cutting-boards-cake-pans-kitchen": GIFTS_CATS.kitchen,
+  "cutting-boards": GIFTS_CATS.kitchen,
+  "serving-trays": GIFTS_CATS.kitchen,
   "bbq-sets-and-utensils": GIFTS_CATS.kitchen,
   "flasks-flask-sets-and-accessories": GIFTS_CATS.kitchen,
   "scented-candles": GIFTS_CATS.kitchen,
@@ -9402,6 +9416,7 @@ const CATEGORY_BY_SUBSLUG: Record<string, { id: string; slug: string; name: stri
 /* redirect from the old slug in next.config.ts.                        */
 /* ------------------------------------------------------------------ */
 const SUBCATEGORY_RENAMES: Record<string, { slug: string; name: string }> = {
+  "Cutting Boards, Cake Pans, Kitchen": { slug: "cutting-boards", name: "Cutting Boards" },
   // Feed ships "Tumbers" — the only misspelling in the taxonomy.
   "30 oz. Tumbers": { slug: "30-oz-tumblers", name: "30 oz. Tumblers" },
 };

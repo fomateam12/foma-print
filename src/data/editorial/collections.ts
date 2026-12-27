@@ -267,7 +267,7 @@ export const COLLECTION_COPY: Record<string, EditorialEntry> = {
     },
   },
 
-  "kitchen-and-bar/cutting-boards-cake-pans-kitchen": {
+  "kitchen-and-bar/cutting-boards": {
     en: {
       intro: [
         "Engraved cutting and charcuterie boards are the single best-selling wedding gift in the personalized market, and the reason is that the blank already looks expensive before anything is added to it. A bamboo or walnut board with a family name and a date reads as an heirloom, not as merchandise.",

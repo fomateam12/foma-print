@@ -496,8 +496,8 @@ export const fomaProducts: Product[] = [
     categoryId: "1",
     categorySlug: "gifts-and-promotions",
     categoryName: "Gifts & Promotions",
-    subcategorySlug: "cutting-boards-cake-pans-kitchen",
-    subcategoryName: "Cutting Boards, Cake Pans, Kitchen",
+    subcategorySlug: "cutting-boards",
+    subcategoryName: "Cutting Boards",
     weightLb: 7.94,
     dimensions: "16.25 × 12 × 0.5 in",
     description:
@@ -556,8 +556,8 @@ export const fomaProducts: Product[] = [
     categoryId: "1",
     categorySlug: "gifts-and-promotions",
     categoryName: "Gifts & Promotions",
-    subcategorySlug: "cutting-boards-cake-pans-kitchen",
-    subcategoryName: "Cutting Boards, Cake Pans, Kitchen",
+    subcategorySlug: "cutting-boards",
+    subcategoryName: "Cutting Boards",
     weightLb: 4.9,
     dimensions: "15.5 × 9 × 0.5 in",
     description:
@@ -785,8 +785,8 @@ export const fomaProducts: Product[] = [
     categoryId: "1",
     categorySlug: "gifts-and-promotions",
     categoryName: "Gifts & Promotions",
-    subcategorySlug: "cutting-boards-cake-pans-kitchen",
-    subcategoryName: "Cutting Boards, Cake Pans, Kitchen",
+    subcategorySlug: "cutting-boards",
+    subcategoryName: "Cutting Boards",
     dimensions: "16 × 11 × 1 in",
     description:
       "Personalized double-sided bamboo cutting & charcuterie board (16 × 11 × 1 in) with a juice groove and side handles — laser-engraved to order with a name, monogram or family design. Ships next day.",
@@ -844,8 +844,8 @@ export const fomaProducts: Product[] = [
     categoryId: "1",
     categorySlug: "gifts-and-promotions",
     categoryName: "Gifts & Promotions",
-    subcategorySlug: "cutting-boards-cake-pans-kitchen",
-    subcategoryName: "Cutting Boards, Cake Pans, Kitchen",
+    subcategorySlug: "cutting-boards",
+    subcategoryName: "Cutting Boards",
     dimensions: "14.25 × 14.25 × 1.5 in",
     weightLb: 4,
     description:
